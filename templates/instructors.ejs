@@ -22,19 +22,19 @@
         <ul>
           <% if (entry.role) { %>
           <li>
-            <i class="fa-solid fa-user"></i>
+            <i class="bi bi-person-fill" aria-hidden="true"></i>
             <%= entry.role %>
           </li>
           <% } %>
           <% if (entry.email) { %>
           <li>
-            <i class="fa-solid fa-envelope"></i>
+            <i class="bi bi-envelope-fill" aria-hidden="true"></i>
             <a href="mailto:<%- entry.email %>"><%= entry.email %></a>
           </li>
           <% } %>
           <% if (entry.office_hours) { %>
           <li>
-            <i class="fa-solid fa-calendar"></i>
+            <i class="bi bi-calendar-event-fill" aria-hidden="true"></i>
             <%= entry.office_hours %>
           </li>
           <% } %>

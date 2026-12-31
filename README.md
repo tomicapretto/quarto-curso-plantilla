@@ -65,7 +65,6 @@ Una vez clonado el repositorio, estos archivos se pueden modificar para adaptar 
 
 ## Extensiones
 
-Se utilizan las siguientes extensiones de Quarto:
+La portada usa Bootstrap Icons. La plantilla incluye la siguiente extensión de Quarto:
 
-- [quarto-ext/fontawesome](https://github.com/quarto-ext/fontawesome): para usar íconos de Font Awesome.
 - [pandoc-ext/section-bibliographies](https://github.com/pandoc-ext/section-bibliographies): para generar bibliografías por sección.

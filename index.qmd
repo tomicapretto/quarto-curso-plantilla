@@ -15,8 +15,3 @@ listing:
 
 :::: {#instructors}
 :::
-
-<!-- Necesario para que se carguen las dependencias para los iconos de fontawesome -->
-::: {style="display:none"}
-{{< fa graduation-cap >}}
-:::

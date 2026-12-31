@@ -44,14 +44,15 @@ defaults:
       link-font-color-active: $brand-red-dark
 
       # Navbar styles
+      navbar-link-style: underline  # underline o color
       navbar-font-family: Roboto Slab
       navbar-background-color: $brand-blue
       navbar-font-color: $brand-white
       navbar-font-color-hover: $brand-blue-light
       navbar-font-color-active: $brand-blue-dark
 
-      navbar-decoration-color-hover: $brand-blue  # "Invisible"
-      navbar-decoration-color-active: $brand-blue # "Invisible"
+      navbar-decoration-color-hover: currentColor
+      navbar-decoration-color-active: currentColor
 
       # Footer styles
       footer-background-color: $brand-gray-600

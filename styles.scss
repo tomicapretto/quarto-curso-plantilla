@@ -45,8 +45,14 @@ a {
     i {
       font-size: 1.2rem;
     }
+  }
 
-    .menu-text {
+  @if $navbar-link-style == underline {
+    .navbar-nav .nav-link {
+      color: $navbar-font-color;
+    }
+
+    .nav-link .menu-text {
       position: relative;
       display: inline-block;
 
@@ -59,27 +65,30 @@ a {
         height: 3px;
         transform: translateX(-50%) scaleX(0);
         transform-origin: center;
-        transition: transform 0.3s ease;
+        @media (prefers-reduced-motion: no-preference) {
+          transition: transform 0.3s ease;
+        }
         background-color: $navbar-decoration-color-hover;
       }
     }
 
-    &:not(.active):hover .menu-text::after {
+    .nav-link:focus-visible .menu-text::after,
+    .nav-link:not(.active):hover .menu-text::after {
       transform: translateX(-50%) scaleX(1);
       background-color: $navbar-decoration-color-hover;
     }
 
-    &.active .menu-text::after {
+    .nav-link.active .menu-text::after {
       transform: translateX(-50%) scaleX(1);
       background-color: $navbar-decoration-color-active;
     }
-  }
-  .navbar-nav {
-    .nav-link.active {
+  } @else {
+    .navbar-nav .nav-link.active {
       color: $navbar-font-color-active;
     }
 
-    .nav-link:not(.active):hover {
+    .navbar-nav .nav-link:not(.active):hover,
+    .navbar-nav .nav-link:not(.active):focus-visible {
       color: $navbar-font-color-hover;
     }
   }
@@ -149,6 +158,10 @@ div.sidebar-item-container {
   .show > .nav-link,
   .sidebar-link > code {
     color: $sidebar-link-font-color-active;
+  }
+
+  .sidebar-link:hover,
+  .sidebar-link:focus-visible {
     text-decoration: $sidebar-link-text-decoration;
     text-decoration-thickness: $sidebar-link-text-decoration-thickness;
   }
@@ -170,6 +183,7 @@ div.sidebar-item-container {
   }
 
   i {
+    display: inline-block;
     width: 1.2rem;
     text-align: left;
   }
@@ -186,7 +200,7 @@ div.sidebar-item-container {
 
   h2 {
     margin-top: 0;
-    font-size: 2.5rem;
+    font-size: 2.4rem;
   }
 
   ul {
@@ -200,13 +214,14 @@ div.sidebar-item-container {
   }
 
   i {
+    display: inline-block;
     width: 1.4rem;
     text-align: center;
   }
 }
 
 .front-image {
-  width: 80%;
+  width: 55%;
 }
 
 .hero-img-container {
@@ -216,9 +231,9 @@ div.sidebar-item-container {
   text-align: center;
 }
 
-@media (max-width: 575px) {
+@media (max-width: 767px) {
   .front-image {
-    width: 50%;
+    width: 40%;
   }
 }
 
